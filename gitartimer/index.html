@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="no"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gitartimer | Melodihuset - Din reise med gitaren</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet">
+    
+
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+<body class="smooth-scroll">
+
+    <!-- Animated Background -->
+    <div class="color-waves">
+        <div class="wave wave1"></div>
+        <div class="wave wave2"></div>
+        <div class="wave wave3"></div>
+    </div>
+
+    <!-- HEADER VERBATIM -->
+    <nav class="fixed top-0 w-full z-50 bg-white border-b border-gray-100 shadow-sm py-4 md:py-5">
+        <div class="max-w-7xl mx-auto px-6 md:px-8 flex justify-between items-center">
+            <a href="https://www.melodihuset.no/" class="flex items-center gap-3 text-2xl md:text-3xl font-bold serif text-gray-900 tracking-tight cursor-pointer hover:opacity-80 transition-opacity" style="cursor: default;">
+                <img src="assets/images/1783540313550_original_logo.png" alt="Melodihuset Logo" class="h-8 w-8 md:h-10 md:w-10 object-contain">
+            </a>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-10 text-sm font-bold uppercase tracking-widest text-gray-600">
+                
+                
+                
+                
+            </div>
+
+            <div class="flex items-center space-x-3 md:space-x-6">
+                <a href="https://app.lapsula.com/shop/cmg967ach002d1261yqcw1i4o/book-service-pwcnktxycux1obig96biqebv" target="_blank" class="hidden sm:inline-flex bg-gray-900 text-white px-7 py-2.5 rounded-full text-sm font-bold btn-hover" style="cursor: default;">Book Gitartime</a>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden text-gray-900 focus:outline-none p-2 bg-white rounded-xl border border-gray-200 shadow-sm transition-all active:scale-90" aria-label="Menu">
+                    <i class="bi bi-list text-3xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="fixed inset-0 bg-white z-[60] flex flex-col items-center justify-center transition-transform duration-500 ease-in-out translate-x-full md:hidden">
+            <button id="close-menu-button" class="absolute top-8 right-8 text-gray-900 p-2 hover:text-pink-600 transition-colors">
+                <i class="bi bi-x-lg text-3xl"></i>
+            </button>
+            
+            <div class="flex flex-col items-center space-y-10 text-3xl font-bold serif tracking-tight text-gray-900">
+                <a href="#om-meg" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Om Meg</a>
+                <a href="#tjenester" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Undervisning</a>
+                <a href="#nivå" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Nivå</a>
+                <a href="https://app.lapsula.com/shop/cmg967ach002d1261yqcw1i4o/book-service-pwcnktxycux1obig96biqebv" target="_blank" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Book Time</a>
+                
+                <div class="pt-6">
+                    <a href="https://app.lapsula.com/shop/cmg967ach002d1261yqcw1i4o/book-service-pwcnktxycux1obig96biqebv" target="_blank" class="mobile-link bg-pink-600 text-white px-12 py-5 rounded-2xl text-xl font-bold shadow-xl active:scale-95 btn-hover" style="cursor: default;">Start din reise</a>
+                </div>
+            </div>
+
+            <!-- Mobile Socials Overlay -->
+            <div class="flex space-x-10 mt-20 text-gray-600">
+                <a href="https://www.instagram.com/chrisoglottis/" class="hover:text-pink-600 transition-colors" style="cursor: default;"><i class="bi bi-instagram text-3xl"></i></a>
+                <a href="https://www.tiktok.com/@chrisoglottis" class="hover:text-pink-600 transition-colors" style="cursor: default;"><i class="bi bi-tiktok text-3xl"></i></a>
+                <a href="https://www.snapchat.com/add/chrisoglottis" class="hover:text-pink-600 transition-colors" style="cursor: default;"><i class="bi bi-snapchat text-3xl"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-20 px-6">
+        
+        <!-- HERO SECTION -->
+        <section class="max-w-7xl mx-auto mb-24 md:mb-32 text-center">
+            <h1 class="text-5xl md:text-8xl font-bold mb-10 tracking-tight leading-tight">
+                Gitartimer <br><span class="text-pink-600">med Melodihuset</span>
+            </h1>
+            <div class="max-w-3xl mx-auto glass-card rounded-[40px] p-8 md:p-12">
+                <p class="text-xl md:text-2xl leading-relaxed text-gray-800">
+                    Velkommen til din reise med gitaren! Mitt mål er å lære deg, å lære deg selv. Slik at du kan oppnå alt du ønsker når det kommer til å spille gitar.
+                </p>
+                <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="https://app.lapsula.com/shop/cmg967ach002d1261yqcw1i4o/book-service-pwcnktxycux1obig96biqebv" target="_blank" class="bg-gray-900 text-white px-10 py-4 rounded-full font-bold btn-hover" style="cursor: default;">Start din reise</a>
+                    <a href="#om-meg" class="bg-white/60 text-gray-900 px-10 py-4 rounded-full font-bold border border-white/40 btn-hover" style="cursor: default;">Møt læreren</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT TEACHER -->
+        <section id="om-meg" class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center mb-24 md:mb-32">
+            <div class="relative order-2 md:order-1">
+                <div class="absolute -inset-4 bg-pink-200/50 rounded-[40px] blur-2xl"></div>
+                <img src="assets/images/1783545538288_5d575687-8384-4843-a5af-fbb4a98fcfc7.jpg" class="relative rounded-3xl w-full shadow-2xl object-cover h-full" alt="Din gitarlærer i studio" style="">
+            </div>
+            <div class="glass-card rounded-[40px] p-10 md:p-14 order-1 md:order-2">
+                <span class="inline-block px-4 py-1 bg-pink-200 text-pink-700 rounded-full text-xs font-bold uppercase tracking-widest mb-6">Erfaren Instruktør</span>
+                <h2 class="text-4xl md:text-5xl font-bold mb-8 leading-tight">Lidenskap for Strenger</h2>
+                <div class="space-y-6 text-lg text-gray-700 leading-relaxed">
+                    <p class="">
+                        Er du klar til å ta dine første grep på gitaren, eller kanskje bygge videre på dine eksisterende ferdigheter? Jeg er her for å hjelpe deg! Jeg er 33 år gammel og har spilt gitar siden jeg var 4. 
+                    </p>
+                    <p>
+                        Med over to tiår med erfaring, hovedsakelig med elektrisk gitar, men også akustisk, er jeg klar til å dele min lidenskap for musikk med deg. Jeg har en forkjærlighet for blues, rock og metal, og jeg nyter ballader og storslåtte gitarsoloer.
+                    </p>
+                    <p>
+                        I tillegg til min undervisningserfaring har jeg spilt i flere band og stått på mange scener, noe som gir meg et bredt perspektiv på musikkens verden.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHILOSOPHY SECTION -->
+        <section class="max-w-4xl mx-auto text-center mb-24 md:mb-32">
+            <div class="p-12 border-y-2 border-pink-200/30">
+                <h2 class="serif italic text-3xl md:text-5xl text-gray-800 mb-6">"Mitt mål er å lære deg, å lære deg selv."</h2>
+                <p class="text-gray-600 text-lg md:text-xl max-w-2xl mx-auto">
+                    Undervisningen handler ikke bare om å kopiere grep, men om å forstå gitarens språk slik at du kan fortsette å utvikle deg på egenhånd resten av livet.
+                </p>
+            </div>
+        </section>
+
+        <!-- GENRES & EXPERTISE -->
+        <section id="tjenester" class="max-w-7xl mx-auto mb-24 md:mb-32">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-6xl font-bold mb-4">Hva vi kan utforske</h2>
+                <p class="text-gray-600 text-lg">Fra klassiske ballader til tunge riff</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Blues -->
+                <div class="glass-card p-10 rounded-3xl text-center btn-hover">
+                    <div class="w-20 h-20 bg-pink-100 rounded-2xl flex items-center justify-center mx-auto mb-8">
+                        <i class="bi bi-music-note-beamed text-4xl text-pink-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Blues</h3>
+                    <p class="text-gray-600">Følelsen, bøyningene og sjel i hvert eneste anslag. Vi lærer de blå tonene.</p>
+                </div>
+                <!-- Rock & Metal -->
+                <div class="glass-card p-10 rounded-3xl text-center btn-hover">
+                    <div class="w-20 h-20 bg-gray-900 rounded-2xl flex items-center justify-center mx-auto mb-8">
+                        <i class="bi bi-lightning-charge-fill text-4xl text-pink-400"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Rock &amp; Metal</h3>
+                    <p class="text-gray-600">Kraftfulle riff, shredding og teknikkene bak de store gitarsoloene.</p>
+                </div>
+                <!-- Ballader & Akustisk -->
+                <div class="glass-card p-10 rounded-3xl text-center btn-hover">
+                    <div class="w-20 h-20 bg-white rounded-2xl flex items-center justify-center mx-auto mb-8">
+                        <i class="bi bi-heart-fill text-4xl text-pink-500"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Ballader</h3>
+                    <p class="text-gray-600">Fingerpicking og harmonier som treffer rett i hjertet, på både el og akustisk.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- LESSON LEVELS -->
+        <section id="nivå" class="max-w-7xl mx-auto mb-24 md:mb-32">
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-[40px] p-12 shadow-sm border border-pink-100 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-3xl font-bold mb-4">Nybegynner</h3>
+                        <p class="text-gray-600 mb-8 text-lg">Dine aller første grep. Vi starter fra scratch med riktig teknikk og spilleglede fra dag én.</p>
+                        <ul class="space-y-4 mb-10">
+                            <li class="flex items-center space-x-3 text-gray-700">
+                                <i class="bi bi-check-circle-fill text-pink-500"></i>
+                                <span>Grunnleggende akkorder</span>
+                            </li>
+                            <li class="flex items-center space-x-3 text-gray-700">
+                                <i class="bi bi-check-circle-fill text-pink-500"></i>
+                                <span>Rytmikk og strumming</span>
+                            </li>
+                            <li class="flex items-center space-x-3 text-gray-700">
+                                <i class="bi bi-check-circle-fill text-pink-500"></i>
+                                <span>Enkle sanger du elsker</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="https://app.lapsula.com/shop/cmg967ach002d1261yqcw1i4o/book-service-pwcnktxycux1obig96biqebv" target="_blank" class="w-full py-4 bg-pink-100 text-pink-700 rounded-2xl font-bold text-center btn-hover" style="cursor: default;">Bli med som nybegynner</a>
+                </div>
+                
+                <div class="bg-gray-900 rounded-[40px] p-12 shadow-2xl flex flex-col justify-between text-white">
+                    <div>
+                        <h3 class="text-3xl font-bold mb-4">Viderekommen</h3>
+                        <p class="text-gray-300 mb-8 text-lg">Bygg videre på det du allerede kan. Vi dykker dypere inn i teori, improvisasjon og avansert teknikk.</p>
+                        <ul class="space-y-4 mb-10">
+                            <li class="flex items-center space-x-3 text-gray-300">
+                                <i class="bi bi-check-circle-fill text-pink-400"></i>
+                                <span>Avansert solospill &amp; improvisasjon</span>
+                            </li>
+                            <li class="flex items-center space-x-3 text-gray-300">
+                                <i class="bi bi-check-circle-fill text-pink-400"></i>
+                                <span>Musikkteori for gitarister</span>
+                            </li>
+                            <li class="flex items-center space-x-3 text-gray-300">
+                                <i class="bi bi-check-circle-fill text-pink-400"></i>
+                                <span>Band-samspill &amp; sceneopptreden</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="https://app.lapsula.com/shop/cmg967ach002d1261yqcw1i4o/book-service-pwcnktxycux1obig96biqebv" target="_blank" class="w-full py-4 bg-pink-500 text-white rounded-2xl font-bold text-center btn-hover" style="cursor: default;">Ta neste steg</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRISINFORMASJON SECTION -->
+        <section id="priser" class="max-w-3xl mx-auto mb-24 md:mb-32 text-center">
+            <div class="glass-card rounded-[40px] p-10 md:p-12 border border-pink-200/30">
+                <span class="inline-block px-4 py-1 bg-pink-200 text-pink-700 rounded-full text-xs font-bold uppercase tracking-widest mb-6">Prisinformasjon</span>
+                <h2 class="text-4xl font-bold mb-6">Enkel og transparent prising</h2>
+                <div class="bg-white/85 rounded-3xl p-8 max-w-md mx-auto shadow-sm border border-pink-100 mb-6">
+                    <p class="text-gray-600 text-sm uppercase tracking-wider mb-2 font-bold">Timepris for undervisning</p>
+                    <p class="text-5xl font-bold text-gray-900 mb-2">1 000 kr <span class="text-lg font-medium text-gray-500">/ time</span></p>
+                    <p class="text-gray-600 text-sm">Ingen bindingstid – lær i ditt eget tempo.</p>
+                </div>
+                <p class="text-gray-700 leading-relaxed max-w-xl mx-auto">
+                    Undervisningen tilpasses helt etter dine ønsker, enten du vil lære favorittlåtene dine eller fordype deg i avansert musikkteori og teknikk.
+                </p>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section class="max-w-4xl mx-auto mb-24 md:mb-32">
+            <h2 class="text-4xl font-bold text-center mb-12">Ofte stilte spørsmål</h2>
+            <div class="space-y-4">
+                <details class="glass-card rounded-2xl overflow-hidden group">
+                    <summary class="flex justify-between items-center p-6 cursor-pointer font-bold text-lg list-none">
+                        Trenger jeg egen gitar for å starte?
+                    </summary>
+                    <div class="p-6 pt-0 text-gray-700 leading-relaxed">
+                        Det er absolutt best å ha sin egen gitar for å kunne øve hjemme, men for den første timen kan vi avtale lån om du bare vil teste det ut først.
+                    </div>
+                </details>
+                <details class="glass-card rounded-2xl overflow-hidden group">
+                    <summary class="flex justify-between items-center p-6 cursor-pointer font-bold text-lg list-none">
+                        Hvor foregår undervisningen?
+                    </summary>
+                    <div class="p-6 pt-0 text-gray-700 leading-relaxed">
+                        Undervisningen foregår i Melodihusets inspirerende lokaler i Kirkeveien 166E, Oslo, eller etter nærmere avtale.
+                    </div>
+                </details>
+                <details class="glass-card rounded-2xl overflow-hidden group">
+                    <summary class="flex justify-between items-center p-6 cursor-pointer font-bold text-lg list-none">
+                        Hvilken alder passer undervisningen for?
+                    </summary>
+                    <div class="p-6 pt-0 text-gray-700 leading-relaxed">
+                        Jeg underviser både barn og voksne! Musikk har ingen aldersgrense, og jeg tilpasser pedagogikken til elevens modenhet og mål.
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- CONTACT CTA SECTION -->
+        <section class="max-w-5xl mx-auto mb-24 md:mb-32">
+            <div class="glass-card rounded-[40px] p-12 md:p-16 text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">Klar for din første time?</h2>
+                <p class="text-xl text-gray-700 mb-10 max-w-2xl mx-auto">Bestill din time i dag og start din musikalske reise sammen med meg i Oslo.</p>
+                <a href="https://app.lapsula.com/shop/cmg967ach002d1261yqcw1i4o/book-service-pwcnktxycux1obig96biqebv" target="_blank" class="inline-block bg-pink-600 text-white px-12 py-5 rounded-full text-xl font-bold shadow-xl hover:bg-pink-700 transition-all btn-hover" style="cursor: default;">Book Gitartime Nå</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER VERBATIM -->
+    <footer class="bg-[#EAB7E9] pt-20 pb-10 px-6 border-t border-white/20 relative">
+        <div class="max-w-7xl mx-auto text-center relative z-10">
+            
+            <!-- Social Icons -->
+            <div class="flex flex-wrap justify-center gap-6 mb-12">
+                <a href="https://www.snapchat.com/add/chrisoglottis?invite_id=NgR6YmLN&amp;locale=nb_NO&amp;share_id=vexM_hhISeeU4dpLsRUkow&amp;sid=f283a60d8f1840d19da7fc281d0f3d90&amp;fbclid=IwZXh0bgNhZW0CMTEAAR0lzwribohEa1Z0E734dr-2Unr5IQjZDh9YhvDDqR5bCp3bFxdMESm06ts_aem_5s0gSiOgj0u2II3nYwVCtA" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/c/c4/Snapchat_logo.svg/1920px-Snapchat_logo.svg.png" alt="Snapchat" class="w-8">
+                </a>
+                <a href="https://open.spotify.com/artist/0d7Up5aIn0VBNRFmPmqnVX" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg" alt="Spotify" class="w-8">
+                </a>
+                <a href="https://www.youtube.com/@ChrisogCharlotte" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://www.iconpacks.net/icons/2/free-youtube-logo-icon-2431-thumb.png" alt="YouTube" class="w-8">
+                </a>
+                <a href="https://www.tiktok.com/@chrisoglottis" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a9/TikTok_logo.svg/1920px-TikTok_logo.svg.png" alt="TikTok" class="w-8">
+                </a>
+                <a href="https://www.instagram.com/chrisoglottis/" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" class="w-8">
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61569205540156" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" class="w-8">
+                </a>
+            </div>
+
+            <div class="space-y-4 mb-10 relative z-10">
+                <p class="text-xl md:text-2xl font-medium text-gray-800">Nedre Ullevål 3, 0850 Oslo</p>
+                <p class="text-lg font-bold text-gray-800">Tlf: 45685407 / 96230463</p>
+                <p class="text-gray-700">Alle rettigheter forbeholdt Melodihuset © 2026</p>
+            </div>
+
+            <div class="flex flex-col items-center gap-6">
+                <a href="https://docs.google.com/document/d/1vKzfCwl7Rbnc01Bx5VKjVWXczV4iWDz9WCaVB13FUXA/edit?usp=sharing" target="_blank" class="bg-black text-[#EAB7E9] px-8 py-3 rounded-lg font-bold uppercase tracking-widest text-sm hover:opacity-80 transition shadow-xl" style="cursor: default;">
+                    GDPR &amp; Vilkår
+                </a>
+                <p class="text-sm text-gray-800">
+                    Utviklet av <a href="https://aichatnorge.no/" target="_blank" class="font-bold border-b border-black" style="cursor: default;">Vikingnet</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Logic
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const closeMenuButton = document.getElementById('close-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('translate-x-full');
+            document.body.style.overflow = mobileMenu.classList.contains('translate-x-full') ? '' : 'hidden';
+        }
+
+        mobileMenuButton.addEventListener('click', toggleMenu);
+        closeMenuButton.addEventListener('click', toggleMenu);
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('translate-x-full');
+                document.body.style.overflow = '';
+            });
+        });
+
+        // Smooth scroll adjustment for fixed header
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 100;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: "smooth"
+                    });
+                }
+            });
+        });
+    </script>
+
+</body></html>

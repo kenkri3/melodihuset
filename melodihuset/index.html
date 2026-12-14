@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="no"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melodihuset | Fra din idé til Spotify</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Dancing+Script:wght@400..700&amp;display=swap" rel="stylesheet">
+    
+
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+<body class="smooth-scroll overflow-x-hidden">
+    <div class="min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-white md:bg-white/30 backdrop-blur-none md:backdrop-blur-xl border-b border-gray-200/80 md:border-white/20 shadow-sm py-4 md:py-5">
+        <div class="max-w-7xl mx-auto px-6 md:px-8 flex justify-between items-center">
+            <a href="https://www.melodihuset.no/" class="flex items-center space-x-3 text-2xl md:text-3xl font-bold serif text-gray-900 tracking-tight" style="cursor: default;">
+                <img src="assets/images/1783540313550_original_logo.png" class="h-10 w-auto md:h-12 object-contain" alt="Melodihuset Logo">
+                
+            </a>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-10 text-sm font-bold uppercase tracking-widest text-gray-600">
+                <a href="https://www.melodihuset.no/hvorfor-velge-oss" class="hover:text-pink-600 transition-colors" style="cursor: default;">Om Oss</a>
+                <a href="#tjenester" class="hover:text-pink-600 transition-colors" style="cursor: default;">Tjenester</a>
+                <a href="#priser" class="hover:text-pink-600 transition-colors" style="cursor: default;">Priser</a>
+                <a href="https://www.melodihuset.no/anmeldelser" class="hover:text-pink-600 transition-colors" style="cursor: default;">Anmeldelser</a>
+                <a href="#kontakt" class="hover:text-pink-600 transition-colors" style="cursor: default;">Kontakt</a>
+            </div>
+
+            <div class="flex items-center space-x-3 md:space-x-6">
+                <a href="https://app.lapsula.com/shop/cmg967ach002d1261yqcw1i4o/book-service-pwcnktxycux1obig96biqebv" class="hidden sm:inline-flex bg-gray-900 text-white px-7 py-2.5 rounded-full text-sm font-bold btn-hover" style="cursor: default;">Book Tid</a>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden text-gray-900 focus:outline-none p-2 bg-white/40 backdrop-blur-sm rounded-xl border border-white/50 shadow-sm transition-all active:scale-90" aria-label="Menu">
+                    <i class="bi bi-list text-3xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="fixed inset-0 bg-white z-[60] flex flex-col items-center justify-center transition-transform duration-500 ease-in-out translate-x-full md:hidden">
+            <button id="close-menu-button" class="absolute top-6 right-6 text-gray-900 p-2 hover:text-pink-600 transition-colors">
+                <i class="bi bi-x-lg text-3xl"></i>
+            </button>
+            
+            <div class="flex flex-col items-center space-y-10 text-3xl font-bold serif tracking-tight text-gray-900">
+                <a href="https://www.melodihuset.no/hvorfor-velge-oss" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Om Oss</a>
+                <a href="#tjenester" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Tjenester</a>
+                <a href="#priser" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Priser</a>
+                <a href="https://www.melodihuset.no/anmeldelser" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Anmeldelser</a>
+                <a href="#kontakt" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Kontakt</a>
+                
+                <div class="pt-6">
+                    <a href="https://app.lapsula.com/shop/cmg967ach002d1261yqcw1i4o/book-service-pwcnktxycux1obig96biqebv" class="mobile-link bg-pink-600 text-white px-12 py-5 rounded-2xl text-xl font-bold shadow-xl active:scale-95 btn-hover" style="cursor: default;">Book Tid Nå</a>
+                </div>
+            </div>
+
+            <!-- Mobile Socials Overlay -->
+            <div class="flex space-x-10 mt-20 text-gray-600">
+                <a href="https://www.instagram.com/chrisoglottis/" class="hover:text-pink-600 transition-colors" style="cursor: default;"><i class="bi bi-instagram text-3xl"></i></a>
+                <a href="https://www.tiktok.com/@chrisoglottis" class="hover:text-pink-600 transition-colors" style="cursor: default;"><i class="bi bi-tiktok text-3xl"></i></a>
+                <a href="https://www.snapchat.com/add/chrisoglottis" class="hover:text-pink-600 transition-colors" style="cursor: default;"><i class="bi bi-snapchat text-3xl"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Color Waves Container -->
+    <div class="color-waves">
+        <div class="wave wave1"></div>
+        <div class="wave wave2"></div>
+        <div class="wave wave3"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-12 md:pt-40 md:pb-24 px-4 md:px-6 transition-all duration-1000 opacity-100 translate-y-0">
+        <div class="max-w-5xl mx-auto flex flex-col gap-10 md:gap-12">
+            <!-- Text Content -->
+            <div class="space-y-6 text-center max-w-3xl mx-auto">
+                <div class="inline-block px-4 py-1.5 rounded-full bg-white/50 border border-white/80 text-[10px] md:text-sm font-medium text-pink-600 uppercase tracking-widest">Velkommen til vårt hjemmestudio</div>
+                <p class="text-xl md:text-3xl text-gray-800 font-light leading-relaxed">Fra din idé til Spotify – La oss gjøre musikkdrømmen din til virkelighet.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="https://app.lapsula.com/shop/cmg967ach002d1261yqcw1i4o/book-service-pwcnktxycux1obig96biqebv" class="bg-[#EAB7E9] text-gray-900 px-6 md:px-8 py-3 md:py-4 rounded-xl text-base md:text-lg font-bold text-center btn-hover shadow-lg" style="cursor: default;">Book Tid Nå</a>
+                    <a href="#tjenester" class="bg-white/80 text-gray-800 px-6 md:px-8 py-3 md:py-4 rounded-xl text-base md:text-lg font-bold text-center btn-hover border border-white/50" style="cursor: default;">Våre Tjenester</a>
+                </div>
+            </div>
+            
+            <!-- Images aligned side-by-side at the same height -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 items-stretch w-full">
+                <!-- First Image (Left) -->
+                <div class="relative w-full h-[280px] sm:h-[360px] md:h-[420px] rounded-3xl overflow-hidden shadow-lg">
+                    <img src="assets/images/1783540313550_original_logo.png" class="w-full h-full object-cover transition duration-500" alt="Musikkstudio interiør" style="">
+                </div>
+                <!-- Second Image (Right) -->
+                <div class="relative w-full h-[280px] sm:h-[360px] md:h-[420px] rounded-3xl overflow-hidden shadow-lg">
+                    <img src="assets/images/1783541358350_475163786_9017254231704431_6967668537438974777_n.jpg" class="w-full h-full object-cover transition duration-500" alt="Melodihuset Studio" style="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dream Vision Section (WOW Section) -->
+    <section class="px-4 md:px-6 py-12 md:py-20 transition-all duration-1000 opacity-100 translate-y-0 opacity-0 translate-y-10" id="hvorfor">
+        <div class="max-w-4xl mx-auto">
+            <div class="glass-card rounded-3xl md:rounded-[40px] p-6 md:p-16 text-center space-y-6 md:space-y-8">
+                <h2 class="text-2xl md:text-5xl leading-tight text-gray-900">Har du en drøm om å lage din egen sang, men er usikker på hvordan du kommer i gang?</h2>
+                <div class="space-y-4 md:space-y-6 text-base md:text-xl text-gray-700 leading-relaxed font-light">
+                    <p>Mange opplever utfordringer med å starte eller mangler riktig utstyr og kunnskap for å gjøre musikkdrømmen til virkelighet. Vi tilbyr en komplett løsning for deg som allerede har en idé!</p>
+                    <p>Uansett om du har skrevet en tekst, komponert en melodi eller ønsker å lage en coverlåt, veileder vi deg gjennom hele prosessen – fra idé til ferdig utgivelse på Spotify eller andre plattformer du ønsker.</p>
+                    <div class="pt-4">
+                        <a href="https://www.melodihuset.no/hvorfor-velge-oss" class="inline-block bg-[#EAB7E9] text-gray-900 px-8 py-3 rounded-full text-base font-bold btn-hover shadow-lg" style="cursor: default;">Les mer om oss her</a>
+                    </div>
+                </div>
+                <div class="pt-2 md:pt-4">
+                    <div class="flex justify-center space-x-3 md:space-x-4">
+                        <span class="w-8 md:w-12 h-1 bg-[#EAB7E9] rounded-full"></span>
+                        <span class="w-8 md:w-12 h-1 bg-[#EAB7E9]/50 rounded-full"></span>
+                        <span class="w-8 md:w-12 h-1 bg-[#EAB7E9]/30 rounded-full"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Grid -->
+    <section class="max-w-7xl mx-auto px-4 md:px-6 py-12 md:py-20 transition-all duration-1000 opacity-100 translate-y-0 opacity-0 translate-y-10">
+        <div class="flex justify-center">
+            <div class="glass-card p-8 md:p-10 rounded-3xl text-center space-y-4 hover:scale-[1.02] transition duration-300 max-w-2xl">
+                <div class="w-14 h-14 md:w-16 md:h-16 bg-[#EAB7E9]/20 rounded-2xl flex items-center justify-center mx-auto mb-4 md:mb-6">
+                    <i class="bi bi-heart-pulse text-2xl md:text-3xl text-pink-600"></i>
+                </div>
+                <h3 class="text-xl md:text-2xl font-bold">Personlig Oppfølging</h3>
+                <p class="text-sm md:text-base text-gray-600">Vi er med deg hele veien. Fra den første ideen til utgivelse på Spotify, gir vi deg trygghet og veiledning.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Accordion Section -->
+    <section class="px-6 py-20 bg-white/30 transition-all duration-1000 opacity-100 translate-y-0 opacity-0 translate-y-10" id="tjenester">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16 space-y-6">
+                <h2 class="text-4xl md:text-6xl text-gray-900">🌟 Våre Tjenester 🌟</h2>
+                <div class="w-24 h-1 bg-[#EAB7E9] mx-auto"></div>
+                <div class="mt-6">
+                    <a href="https://www.melodihuset.no/utdrikningslag-sangopplevelse" class="inline-flex items-center space-x-3 bg-pink-600 text-white px-8 py-3.5 rounded-2xl font-bold hover:bg-pink-700 transition-all shadow-xl hover:scale-[1.02] btn-hover" style="cursor: default;">
+                        <i class="bi bi-stars text-xl"></i>
+                        <span>Vi tilbyr utdrikningslag for kun 4000,-! Les mer her</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Studiotid Main -->
+                <details class="glass-card rounded-2xl overflow-hidden group">
+                    <summary class="flex justify-between items-center p-6 text-xl md:text-2xl font-bold cursor-pointer hover:bg-white/50 transition">
+                        <span>🎵 Studiotid</span>
+                    </summary>
+                    <div class="p-6 pt-0 space-y-4 border-t border-white/50">
+                        
+                        <!-- Nested Comp -->
+                        <details class="bg-white/40 rounded-xl overflow-hidden">
+                            <summary class="p-4 font-semibold flex justify-between items-center cursor-pointer">🎹 Komponering / 🎼 Arrangering</summary>
+                            <div class="p-4 text-gray-700 space-y-3 leading-relaxed">
+                                <p>Har du en tekst eller melodi, men vet ikke hvordan du skal ferdigstille sangen? Vi kan hjelpe deg med å bringe din musikalske visjon til liv.</p>
+                                <p>Vi komponerer en tilpasset akkordprogresjon til din tekst/melodi og gjør sangen klar til innspilling. Vi jobber tett med deg gjennom hele prosessen.</p>
+                            </div>
+                        </details>
+
+                        <!-- Nested Prod -->
+                        <details class="bg-white/40 rounded-xl overflow-hidden">
+                            <summary class="p-4 font-semibold flex justify-between items-center cursor-pointer">🎧 Produksjon</summary>
+                            <div class="p-4 text-gray-700 space-y-3">
+                                <p>Har du allerede tekst, melodi og akkordprogresjonen klar? Vi bistår med å lage hele din backing track, slik at alt er klart til innspilling.</p>
+                                <p>Vi skaper en ferdig produsert sang med alle instrumentene du ønsker å ha med.</p>
+                            </div>
+                        </details>
+
+                        <!-- Nested Rec -->
+                        <details class="bg-white/40 rounded-xl overflow-hidden">
+                            <summary class="p-4 font-semibold flex justify-between items-center cursor-pointer">🎤 Innspilling</summary>
+                            <div class="p-4 text-gray-700">
+                                <p>Kom til oss for å spille inn dine vokaler med profesjonell lydkvalitet. Vi tilbyr et komfortabelt og hjemmekoselig miljø der du kan utføre ditt beste arbeid.</p>
+                            </div>
+                        </details>
+
+                        <!-- Nested Mix -->
+                        <details class="bg-white/40 rounded-xl overflow-hidden">
+                            <summary class="p-4 font-semibold flex justify-between items-center cursor-pointer">🎚️ Mixing / 🎛️ Mastering</summary>
+                            <div class="p-4 text-gray-700 space-y-3">
+                                <p>Vi justerer volum nivåer, panorering, EQ, og kompresjon for å få din innspilling til å høres best mulig ut!</p>
+                                <p>Mastering er den siste poleringen som sørger for optimalt volum for alle plattformer.</p>
+                            </div>
+                        </details>
+
+                        <!-- Nested Other -->
+                        <details class="bg-white/40 rounded-xl overflow-hidden">
+                            <summary class="p-4 font-semibold flex justify-between items-center cursor-pointer">📖 Andre Tjenester</summary>
+                            <div class="p-4 text-gray-700 space-y-3">
+                                <p>🖼️ <strong>Cover Design:</strong> Vi hjelper med ideer eller redigering av bilde til sangen.</p>
+                                <p>📀 <strong>Konvertering:</strong> Sikrer riktige filformater (MP3, WAV).</p>
+                                <p>📑 <strong>TONO:</strong> Registrering for å beskytte dine rettigheter.</p>
+                                <p>📣 <strong>Publisering:</strong> Distribusjon til Spotify, Apple Music, TikTok, m.m.</p>
+                            </div>
+                        </details>
+                    </div>
+                </details>
+
+                <!-- Bachelor Party -->
+                <details class="glass-card rounded-2xl overflow-hidden group">
+                    <summary class="flex justify-between items-center p-6 text-xl md:text-2xl font-bold cursor-pointer hover:bg-white/50 transition">
+                        <span>🎉 Utdrikningslag</span>
+                    </summary>
+                    <div class="p-6 pt-0 border-t border-white/50">
+                        <p class="text-gray-700 py-4">Vi tilbyr også å spille inn sanger på utdrikningslaget ditt for kun 4000,-! Skap uforglemmelige minner med en profesjonell sangopplevelse i vårt studio. <a href="https://www.melodihuset.no/utdrikningslag-sangopplevelse" class="text-pink-600 font-bold hover:underline" style="cursor: default;">Les mer om utdrikningslag her</a></p>
+                    </div>
+                </details>
+
+                <!-- Guitar -->
+                <details class="glass-card rounded-2xl overflow-hidden group">
+                    <summary class="flex justify-between items-center p-6 text-xl md:text-2xl font-bold cursor-pointer hover:bg-white/50 transition">
+                        <span>🎸 Gitar Opplæring</span>
+                    </summary>
+                    <div class="p-6 pt-0 border-t border-white/50">
+                        <p class="text-gray-700 py-4">Lær å spille gitar med personlig tilpassede leksjoner i et hjemmekoselig studio. <a href="https://www.melodihuset.no/gitartimer" class="text-pink-600 font-bold hover:underline" style="cursor: default;">Les mer</a></p>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="max-w-7xl mx-auto px-4 md:px-6 py-12 md:py-20 transition-all duration-1000 opacity-100 translate-y-0 opacity-0 translate-y-10" id="priser">
+        <div class="max-w-4xl mx-auto text-center space-y-6 md:space-y-8 glass-card p-8 md:p-20 rounded-3xl md:rounded-[40px]">
+            <h2 class="text-3xl md:text-6xl text-gray-900 serif mb-4 text-center">Prisinformasjon</h2>
+            <div class="w-20 md:w-24 h-1 bg-[#EAB7E9] mx-auto"></div>
+            <div class="space-y-4 text-lg md:text-2xl text-gray-700 leading-relaxed font-light">
+                <p>Vår faste timespris er <span class="font-semibold text-pink-600">1000,-</span> (1000 kr timen)</p>
+                <p>Pris for utdrikningslag er <span class="font-semibold text-pink-600">4000,-</span></p>
+                <p>Alle prosjekter er unike. Vi <span class="font-semibold text-pink-600">skreddersyr prisen</span> for hver enkelt kunde og prosjekt for å sikre at du får akkurat det du trenger for å realisere din musikalske visjon.</p>
+            </div>
+            <p class="text-sm md:text-base text-gray-600 max-w-xl mx-auto">
+                Ta kontakt for en uforpliktende samtale om ditt prosjekt, så setter vi opp et tilbud som passer dine behov og budsjett.
+            </p>
+            <div class="pt-4 md:pt-8">
+                <a href="#kontakt" class="inline-block bg-gray-900 text-white px-8 md:px-10 py-3 md:py-4 rounded-xl text-base md:text-lg font-bold btn-hover shadow-xl" style="cursor: default;">Få et uforpliktende pristilbud</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof / Videos -->
+    <section class="max-w-7xl mx-auto px-4 md:px-6 py-12 md:py-20 transition-all duration-1000 opacity-100 translate-y-0 opacity-0 translate-y-10">
+        <div class="text-center mb-8 md:mb-16">
+            <h2 class="text-3xl md:text-5xl serif mb-4">Chris og Charlotte fra studio til skjermen</h2>
+            <p class="text-sm md:text-base text-gray-600">Se vår egen reise og bli inspirert</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+            <div class="rounded-3xl overflow-hidden shadow-xl md:shadow-2xl glass-card p-1 md:p-2">
+                <div class="aspect-video">
+                    <iframe class="w-full h-full rounded-2xl" src="https://www.youtube.com/embed/7FTpNNj0GF8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
+                </div>
+            </div>
+            <div class="rounded-3xl overflow-hidden shadow-xl md:shadow-2xl glass-card p-1 md:p-2">
+                <div class="aspect-video">
+                    <iframe class="w-full h-full rounded-2xl" src="https://www.youtube.com/embed/64CCDz6OOzs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Snapchat Prompt -->
+    <section class="py-12 bg-[#EAB7E9]/30 text-center transition-all duration-1000 opacity-100 translate-y-0 opacity-0 translate-y-10">
+        <div class="max-w-4xl mx-auto px-6">
+            <h3 class="text-2xl md:text-3xl font-bold mb-4">Følg oss på Snapchat 👻</h3>
+            <p class="mb-8 text-gray-700">Utforsk musikkreisen vår, se, lytt og følg med på alt som skjer bak kulissene.</p>
+            <a href="https://www.snapchat.com/add/chrisoglottis?invite_id=NgR6YmLN&amp;locale=nb_NO&amp;share_id=vexM_hhISeeU4dpLsRUkow&amp;sid=f283a60d8f1840d19da7fc281d0f3d90&amp;fbclid=IwZXh0bgNhZW0CMTEAAR0lzwribohEa1Z0E734dr-2Unr5IQjZDh9YhvDDqR5bCp3bFxdMESm06ts_aem_5s0gSiOgj0u2II3nYwVCtA" class="inline-flex items-center space-x-2 bg-yellow-400 text-black px-8 py-3 rounded-full font-bold shadow-lg hover:bg-yellow-300 transition" style="cursor: default;">
+                <i class="bi bi-snapchat text-2xl"></i>
+                <span>Add Chris og Charlotte</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="px-4 md:px-6 py-12 md:py-20 transition-all duration-1000 opacity-100 translate-y-0 opacity-0 translate-y-10" id="kontakt">
+        <div class="max-w-xl mx-auto glass-card rounded-3xl md:rounded-[40px] p-6 md:p-12">
+            <div class="text-center mb-6 md:mb-10">
+                <h2 class="text-3xl md:text-4xl serif mb-2">Send oss en melding</h2>
+                <p class="text-sm md:text-base text-gray-600">Vi gleder oss til å høre om din idé!</p>
+            </div>
+            <form action="https://formspree.io/f/xykannpd" method="POST" class="space-y-4 md:space-y-6">
+                <div>
+                    <label class="block text-xs md:text-sm font-bold text-gray-700 mb-2">Navn</label>
+                    <input type="text" name="name" placeholder="Ditt navn" required="" class="w-full px-4 md:px-5 py-3 md:py-4 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-pink-300 bg-white/50 text-sm md:text-base">
+                </div>
+                <div>
+                    <label class="block text-xs md:text-sm font-bold text-gray-700 mb-2">E-post</label>
+                    <input type="email" name="email" placeholder="Din e-post" required="" class="w-full px-4 md:px-5 py-3 md:py-4 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-pink-300 bg-white/50 text-sm md:text-base">
+                </div>
+                <div>
+                    <label class="block text-xs md:text-sm font-bold text-gray-700 mb-2">Din Musikalske Idé</label>
+                    <textarea name="message" rows="4" placeholder="Fortell oss litt om prosjektet ditt..." required="" class="w-full px-4 md:px-5 py-3 md:py-4 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-pink-300 bg-white/50 text-sm md:text-base"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-[#EAB7E9] text-gray-900 py-3 md:py-4 rounded-xl font-bold text-base md:text-lg btn-hover shadow-lg">Send Henvendelse</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#EAB7E9] pt-20 pb-10 px-6 border-t border-white/20 relative">
+        <div class="max-w-7xl mx-auto text-center relative z-10">
+            
+            <!-- Social Icons -->
+            <div class="flex flex-wrap justify-center gap-6 mb-12">
+                <a href="https://www.snapchat.com/add/chrisoglottis?invite_id=NgR6YmLN&amp;locale=nb_NO&amp;share_id=vexM_hhISeeU4dpLsRUkow&amp;sid=f283a60d8f1840d19da7fc281d0f3d90&amp;fbclid=IwZXh0bgNhZW0CMTEAAR0lzwribohEa1Z0E734dr-2Unr5IQjZDh9YhvDDqR5bCp3bFxdMESm06ts_aem_5s0gSiOgj0u2II3nYwVCtA" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/c/c4/Snapchat_logo.svg/1920px-Snapchat_logo.svg.png" alt="Snapchat" class="w-8">
+                </a>
+                <a href="https://open.spotify.com/artist/0d7Up5aIn0VBNRFmPmqnVX" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg" alt="Spotify" class="w-8">
+                </a>
+                <a href="https://www.youtube.com/@ChrisogCharlotte" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://www.iconpacks.net/icons/2/free-youtube-logo-icon-2431-thumb.png" alt="YouTube" class="w-8">
+                </a>
+                <a href="https://www.tiktok.com/@chrisoglottis" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a9/TikTok_logo.svg/1920px-TikTok_logo.svg.png" alt="TikTok" class="w-8">
+                </a>
+                <a href="https://www.instagram.com/chrisoglottis/" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" class="w-8">
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61569205540156" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" class="w-8">
+                </a>
+            </div>
+
+            <div class="space-y-4 mb-10 relative z-10">
+                <p class="text-xl md:text-2xl font-medium text-gray-800">Nedre Ullevål 3, 0850 Oslo</p>
+                <p class="text-lg font-bold text-gray-800">Tlf: 45685407 / 96230463</p>
+                <p class="text-gray-700">Alle rettigheter forbeholdt Melodihuset © 2026</p>
+            </div>
+
+            <div class="flex flex-col items-center gap-6">
+                <a href="https://docs.google.com/document/d/1vKzfCwl7Rbnc01Bx5VKjVWXczV4iWDz9WCaVB13FUXA/edit?usp=sharing" target="_blank" class="bg-black text-[#EAB7E9] px-8 py-3 rounded-lg font-bold uppercase tracking-widest text-sm hover:opacity-80 transition shadow-xl" style="cursor: default;">
+                    GDPR &amp; Vilkår
+                </a>
+                <p class="text-sm text-gray-800">
+                    Utviklet av <a href="https://aichatnorge.no/" target="_blank" class="font-bold border-b border-black" style="cursor: default;">Vikingnet</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const closeMenuButton = document.getElementById('close-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('translate-x-full');
+            if (!mobileMenu.classList.contains('translate-x-full')) {
+                document.body.style.overflow = 'hidden';
+            } else {
+                document.body.style.overflow = '';
+            }
+        }
+
+        if (mobileMenuButton && mobileMenu && closeMenuButton) {
+            mobileMenuButton.addEventListener('click', toggleMenu);
+            closeMenuButton.addEventListener('click', toggleMenu);
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', toggleMenu);
+            });
+        }
+
+        // Simple Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach((section, index) => {
+            // Immediately show the first section (Hero) to improve LCP and initial user experience
+            if (index === 0) {
+                section.classList.add('opacity-100', 'translate-y-0');
+            } else {
+                section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+                observer.observe(section);
+            }
+        });
+    </script>
+    </div>
+</body></html>

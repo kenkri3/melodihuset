@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="no"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artistenes Historier | Melodihuset Testimonials</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Dancing+Script:wght@400..700&amp;display=swap" rel="stylesheet">
+    
+
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+<body class="smooth-scroll">
+
+    <!-- Background Waves -->
+    <div class="color-waves">
+        <div class="wave wave1"></div>
+        <div class="wave wave2"></div>
+        <div class="wave wave3"></div>
+    </div>
+
+    <!-- HEADER VERBATIM -->
+    <nav class="fixed top-0 w-full z-50 bg-white border-b border-gray-100 shadow-sm py-4 md:py-5">
+        <div class="max-w-7xl mx-auto px-6 md:px-8 flex justify-between items-center">
+            <a href="https://www.melodihuset.no/" class="flex items-center space-x-3 text-2xl md:text-3xl font-bold serif text-gray-900 tracking-tight" style="cursor: default;">
+                <img src="assets/images/1783540313550_original_logo.png" class="h-10 w-auto md:h-12 object-contain" alt="Melodihuset Logo">
+                
+            </a>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-10 text-sm font-bold uppercase tracking-widest text-gray-600">
+                
+                
+                
+                
+            </div>
+
+            <div class="flex items-center space-x-3 md:space-x-4">
+                <a href="mailto:chris@melodihuset.no" target="_blank" class="hidden sm:inline-flex bg-pink-600 text-white px-7 py-2.5 rounded-full text-sm font-bold btn-hover" style="cursor: default;">Ta kontakt</a>
+                <a href="https://app.lapsula.com/shop/cmg967ach002d1261yqcw1i4o/book-service-pwcnktxycux1obig96biqebv" class="hidden sm:inline-flex bg-gray-900 text-white px-7 py-2.5 rounded-full text-sm font-bold btn-hover" style="cursor: default;">Book Tid</a>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden text-gray-900 focus:outline-none p-2 bg-white rounded-xl border border-gray-200 shadow-sm transition-all active:scale-90" aria-label="Menu">
+                    <i class="bi bi-list text-3xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="fixed inset-0 bg-white z-[60] flex flex-col items-center justify-center transition-transform duration-500 ease-in-out translate-x-full md:hidden">
+            <button id="close-menu-button" class="absolute top-8 right-8 text-gray-900 p-2 hover:text-pink-600 transition-colors">
+                <i class="bi bi-x-lg text-3xl"></i>
+            </button>
+            
+            <div class="flex flex-col items-center space-y-8 text-3xl font-bold serif tracking-tight text-gray-900">
+                <a href="https://www.melodihuset.no/hvorfor-velge-oss" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Om Oss</a>
+                <a href="#tjenester" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Tjenester</a>
+                <a href="#priser" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Priser</a>
+                <a href="mailto:chris@melodihuset.no" target="_blank" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Ta kontakt</a>
+                
+                <div class="pt-4 flex flex-col items-center space-y-4">
+                    <a href="mailto:chris@melodihuset.no" target="_blank" class="mobile-link bg-pink-600 text-white px-12 py-4 rounded-2xl text-xl font-bold shadow-xl active:scale-95 btn-hover text-center w-64" style="cursor: default;">Ta Kontakt</a>
+                    <a href="https://app.lapsula.com/shop/cmg967ach002d1261yqcw1i4o/book-service-pwcnktxycux1obig96biqebv" class="mobile-link bg-gray-900 text-white px-12 py-4 rounded-2xl text-xl font-bold shadow-xl active:scale-95 btn-hover text-center w-64" style="cursor: default;">Book Tid Nå</a>
+                </div>
+            </div>
+
+            <!-- Mobile Socials Overlay -->
+            <div class="flex space-x-10 mt-20 text-gray-600">
+                <a href="https://www.instagram.com/chrisoglottis/" class="hover:text-pink-600 transition-colors" style="cursor: default;"><i class="bi bi-instagram text-3xl"></i></a>
+                <a href="https://www.tiktok.com/@chrisoglottis" class="hover:text-pink-600 transition-colors" style="cursor: default;"><i class="bi bi-tiktok text-3xl"></i></a>
+                <a href="https://www.snapchat.com/add/chrisoglottis" class="hover:text-pink-600 transition-colors" style="cursor: default;"><i class="bi bi-snapchat text-3xl"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-20">
+        <!-- Hero Section -->
+        <section class="max-w-4xl mx-auto px-6 text-center mb-24">
+            <p class="script-font text-2xl md:text-3xl text-pink-600 mb-4">Anmeldelser</p>
+            <h1 class="text-4xl md:text-6xl font-bold text-gray-900 leading-tight mb-6">Hva våre fantastiske kunder sier om oss</h1>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-8">
+                Her er de ekte historiene og opplevelsene fra de herlige menneskene som har sunget, skapt og spilt inn musikk hos oss i Melodihuset.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="mailto:chris@melodihuset.no" target="_blank" class="inline-flex items-center justify-center bg-pink-600 text-white px-8 py-3.5 rounded-full text-base font-bold shadow-lg btn-hover transition-all" style="cursor: default;">
+                    <i class="bi bi-envelope-fill mr-2"></i> Ta kontakt
+                </a>
+                <a href="https://app.lapsula.com/shop/cmg967ach002d1261yqcw1i4o/book-service-pwcnktxycux1obig96biqebv" target="_blank" class="inline-flex items-center justify-center bg-gray-900 text-white px-8 py-3.5 rounded-full text-base font-bold shadow-lg btn-hover transition-all" style="cursor: default;">
+                    <i class="bi bi-calendar-event-fill mr-2"></i> Book Tid
+                </a>
+            </div>
+        </section>
+
+        <!-- Client Logos -->
+        <section class="max-w-7xl mx-auto px-6 mb-24">
+            <div class="flex flex-wrap items-center justify-center gap-12 md:gap-20">
+                
+                
+                
+                
+                
+            </div>
+        </section>
+
+        <!-- Testimonial Grid -->
+        <section class="max-w-7xl mx-auto px-6 mb-32">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="glass-card p-8 rounded-3xl relative flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-pink-500 mb-6">
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                        </div>
+                        <p class="text-gray-700 italic leading-relaxed mb-8">
+                            "Vi var en gjeng karer i utdrikningslag på besøk i Melodihuset hvor vi spilte inn en låt. Det var herlig komisk for alle og akkurat passe kleint for brudgommen. Chris geleidet hovedpersonen gjennom utfordringen på en trygg og profesjonell måte og satte sammen innsatsen til et imponerende resultat på rekordtid. Vi kan varmt anbefale Melodihuset for alle som vil utfordre seg selv eller andre foran mikrofonen. Om det er for gøy eller på alvor. Takk for oss"
+                        </p>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-pink-100 flex items-center justify-center text-pink-600 font-bold text-lg mr-4 border border-pink-200">C</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Carl</h4>
+                            <p class="text-sm text-gray-500">Kunde</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="glass-card p-8 rounded-3xl relative flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-pink-500 mb-6">
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                        </div>
+                        <p class="text-gray-700 italic leading-relaxed mb-8">
+                            "Tusen takk for muligheten til å gi bruden et herlig minne og en fantastisk start på utdrikningslaget. Med teksten vår, miksingen til Chris og gode innspill fra Charlotte underveis, ble temasangen en banger. Takk også for gjestfriheten, og at dere faktisk avlyste egne reiseplaner kvelden før en konsert for å spille inn med oss! Det setter vi utrolig stor pris på. Bruden elsker sin nye favorittsang, og vi kunne ikke vært mer fornøyde. Tusen takk! Hilsen T, W, og IA."
+                        </p>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-pink-100 flex items-center justify-center text-pink-600 font-bold text-lg mr-4 border border-pink-200">I</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Inger Anine Holta</h4>
+                            <p class="text-sm text-gray-500">Kunde</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="glass-card p-8 rounded-3xl relative flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-pink-500 mb-6">
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                        </div>
+                        <p class="text-gray-700 italic leading-relaxed mb-8">
+                            "En uforglemmelig opplevelse hos Charlotte og Chris fra melodihuset! Jeg og mine og veninner besøkte Charlotte og Chris i forbindelse med mitt utdrikningslag – og FOR en opplevelse! Allerede da vi kom inn døren, ble vi møtt med de største smilene og den mest smittende energien. De fikk oss til å føle oss hjertelig welkomne. Som brud var jeg ganske nervøs for å synge, men Charlotte og Chris skapte en så trygg og avslappet stemning at jeg klarte å senke skuldrene og bare nyte det. Takket være deres engasjement, støtte og profesjonelle veiledning ble resultatet overraskende bra – og hele opplevelsen i studio føltes rett og slett magisk! Et ekstra stort pluss er at Chris redigerte sangen lynraskt – vi fikk den tilsendt bare én time senere, og den ble virkelig prikken over i-en for utdrikningslaget. Tusen takk for at dere gjorde dagen så spesiell. Anbefales på det varmeste! Mvh Pia Marlen Larsen"
+                        </p>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-pink-100 flex items-center justify-center text-pink-600 font-bold text-lg mr-4 border border-pink-200">P</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Pia Marlen Larsen</h4>
+                            <p class="text-sm text-gray-500">Brud &amp; Kunde</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="glass-card p-8 rounded-3xl relative flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-pink-500 mb-6">
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                        </div>
+                        <p class="text-gray-700 italic leading-relaxed mb-8">
+                            "Kjempeflott opplegg med dyktige folk, super service og fantastisk god veiledning Kan anbefales videre på det varmeste Jeg benytter meg mer enn gjerne av tjenestene deres igjen"
+                        </p>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-pink-100 flex items-center justify-center text-pink-600 font-bold text-lg mr-4 border border-pink-200">G</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Gro Mette Løvheim</h4>
+                            <p class="text-sm text-gray-500">Kunde</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="glass-card p-8 rounded-3xl relative flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-pink-500 mb-6">
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                        </div>
+                        <p class="text-gray-700 italic leading-relaxed mb-8">
+                            "Jeg hadde en fantastisk opplevelse med å jobbe med Melodihuset som produsent. Jeg kom inn med en tekst jeg hadde skrevet selv, og Melodihuset hjalp meg med å forme og produsere musikken rundt den. De var utrolig flinke til å lytte til mine ideer, samtidig som de bidro med sin musikalske erfaring og kreative innspill. Samarbeidet var profesjonelt, inspirerende og effektivt. De klarte å skape en sound som passet perfekt til både teksten og følelsen jeg ønsket å formidle. Det var tydelig at de bryr seg om detaljene og virkelig ønsker at låten skal bli best mulig. Resultatet ble en låt jeg er stolt av, og jeg er veldig takknemlig for hjelpen og støtten jeg fikk underveis. Anbefales på det varmeste til alle som ønsker å utvikle egne tekster til ferdige, profesjonelle produksjoner. Anbefales! Tusen takk!"
+                        </p>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-pink-100 flex items-center justify-center text-pink-600 font-bold text-lg mr-4 border border-pink-200">L</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Linn-Sofie Tiongzon</h4>
+                            <p class="text-sm text-gray-500">Låtskriver &amp; Kunde</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="glass-card p-8 rounded-3xl relative flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-pink-500 mb-6">
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                            <i class="bi bi-star-fill mx-0.5"></i>
+                        </div>
+                        <p class="text-gray-700 italic leading-relaxed mb-8">
+                            "Som amatører fikk vi veldig god hjelp av Chris og Charlotte. De var veldig enkle å kommunisere med, og hjalp oss med å bli komfortable i studio. Vi fikk også veldig god hjelp av Charlotte til å treffe tonene i sangen. Anbefales!"
+                        </p>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-pink-100 flex items-center justify-center text-pink-600 font-bold text-lg mr-4 border border-pink-200">A</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Anonym</h4>
+                            <p class="text-sm text-gray-500">Kunde</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Submission Form -->
+        <section class="max-w-4xl mx-auto px-6 mb-32">
+            
+        </section>
+
+        <!-- CTA Final -->
+        <section class="max-w-7xl mx-auto px-6">
+            
+        </section>
+    </main>
+
+    <!-- FOOTER VERBATIM -->
+    <footer class="bg-[#EAB7E9] pt-20 pb-10 px-6 border-t border-white/20 relative">
+        <div class="max-w-7xl mx-auto text-center relative z-10">
+            
+            <!-- Social Icons -->
+            <div class="flex flex-wrap justify-center gap-6 mb-12">
+                <a href="https://www.snapchat.com/add/chrisoglottis?invite_id=NgR6YmLN&amp;locale=nb_NO&amp;share_id=vexM_hhISeeU4dpLsRUkow&amp;sid=f283a60d8f1840d19da7fc281d0f3d90&amp;fbclid=IwZXh0bgNhZW0CMTEAAR0lzwribohEa1Z0E734dr-2Unr5IQjZDh9YhvDDqR5bCp3bFxdMESm06ts_aem_5s0gSiOgj0u2II3nYwVCtA" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/c/c4/Snapchat_logo.svg/1920px-Snapchat_logo.svg.png" alt="Snapchat" class="w-8">
+                </a>
+                <a href="https://open.spotify.com/artist/0d7Up5aIn0VBNRFmPmqnVX" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg" alt="Spotify" class="w-8">
+                </a>
+                <a href="https://www.youtube.com/@ChrisogCharlotte" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://www.iconpacks.net/icons/2/free-youtube-logo-icon-2431-thumb.png" alt="YouTube" class="w-8">
+                </a>
+                <a href="https://www.tiktok.com/@chrisoglottis" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a9/TikTok_logo.svg/1920px-TikTok_logo.svg.png" alt="TikTok" class="w-8">
+                </a>
+                <a href="https://www.instagram.com/chrisoglottis/" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" class="w-8">
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61569205540156" target="_blank" class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-lg hover:-translate-y-1 transition duration-300" style="cursor: default;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" class="w-8">
+                </a>
+            </div>
+
+            <div class="space-y-4 mb-10 relative z-10">
+                <p class="text-xl md:text-2xl font-medium text-gray-800">Nedre Ullevål 3, 0850 Oslo</p>
+                <p class="text-lg font-bold text-gray-800">Tlf: 45685407 / 96230463</p>
+                <p class="text-gray-700">Alle rettigheter forbeholdt Melodihuset © 2026</p>
+            </div>
+
+            <div class="flex flex-col items-center gap-6">
+                <a href="https://docs.google.com/document/d/1vKzfCwl7Rbnc01Bx5VKjVWXczV4iWDz9WCaVB13FUXA/edit?usp=sharing" target="_blank" class="bg-black text-[#EAB7E9] px-8 py-3 rounded-lg font-bold uppercase tracking-widest text-sm hover:opacity-80 transition shadow-xl" style="cursor: default;">
+                    GDPR &amp; Vilkår
+                </a>
+                <p class="text-sm text-gray-800">
+                    Utviklet av <a href="https://aichatnorge.no/" target="_blank" class="font-bold border-b border-black" style="cursor: default;">Vikingnet</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Logic
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const closeMenuButton = document.getElementById('close-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('translate-x-full');
+            document.body.style.overflow = mobileMenu.classList.contains('translate-x-full') ? 'auto' : 'hidden';
+        }
+
+        mobileMenuButton.addEventListener('click', toggleMenu);
+        closeMenuButton.addEventListener('click', toggleMenu);
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('translate-x-full');
+                document.body.style.overflow = 'auto';
+            });
+        });
+
+        // Form submission prevention for demo
+        const form = document.querySelector('form');
+        if (form) {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('Takk for din tilbakemelding! Den vil bli gjennomgått av vårt team.');
+            });
+        }
+    </script>
+
+</body></html>
