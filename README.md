@@ -9,4 +9,4 @@ Sider:
 - `/anmeldelser/`
 - `/hvorfor-velge-oss/`
 
-Kopien er uendret fra eksporten. Interne menylenker i HTML-en peker fortsatt til `https://www.melodihuset.no/...`, slik de gjør i den opprinnelige koden.
+Etter eksporten er det lagt inn et cookie-samtykkebanner på alle sider, med samme tekst og oppførsel som live-siden (Accept/Decline lagrer valget i localStorage-nøkkelen `gdpr-accepted`). Ellers er koden som eksportert. Interne menylenker i HTML-en peker fortsatt til `https://www.melodihuset.no/...`, slik de gjør i den opprinnelige koden.

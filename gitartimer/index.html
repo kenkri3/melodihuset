@@ -9,6 +9,17 @@
     
 
     <link rel="stylesheet" href="css/style.css">
+  <style id="gdpr-banner-style">
+.gdpr-popup { position: fixed; bottom: 20px; left: 20px; max-width: 350px; background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 20px rgba(0,0,0,0.15); z-index: 9999; font-size: 14px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; border: 1px solid #e5e7eb; line-height: 1.5; }
+.gdpr-popup--hidden { display: none; }
+.gdpr-popup--visible { display: block; }
+.gdpr-popup__text { margin: 0 0 10px; color: #374151; }
+.gdpr-popup__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.gdpr-popup__button { padding: 10px 20px; border-radius: 6px; cursor: pointer; font-size: 14px; font-weight: 500; border: none; transition: opacity 0.2s; }
+.gdpr-popup__button:hover { opacity: 0.9; }
+.gdpr-popup__button--accept { background: #3b82f6; color: #fff; }
+.gdpr-popup__button--decline { background: #f3f4f6; color: #374151; border: 1px solid #d1d5db; }
+</style>
   </head>
 <body class="smooth-scroll">
 
@@ -346,4 +357,25 @@
         });
     </script>
 
+<div class="gdpr-popup gdpr-popup--hidden">
+      <p class="gdpr-popup__text">Vi bruker informasjonskapsler og lignende teknologier for å forbedre nettleseropplevelsen din og tilpasse innhold. Ved å fortsette å bruke nettstedet vårt, samtykker du til vår bruk av informasjonskapsler.</p>
+      <div class="gdpr-popup__actions">
+        <button class="gdpr-popup__button gdpr-popup__button--accept" onclick="(function(){try{localStorage.setItem('gdpr-accepted','true');var p=this.closest('.gdpr-popup');if(p){p.classList.remove('gdpr-popup--visible');p.classList.add('gdpr-popup--hidden');}}catch(e){console.error(e);}}).call(this);">Accept</button>
+        <button class="gdpr-popup__button gdpr-popup__button--decline" onclick="(function(){try{localStorage.setItem('gdpr-accepted','false');var p=this.closest('.gdpr-popup');if(p){p.classList.remove('gdpr-popup--visible');p.classList.add('gdpr-popup--hidden');}}catch(e){console.error(e);}}).call(this);">Decline</button>
+      </div>
+    </div>
+    <script>
+      (function() {
+        try {
+          var val = localStorage.getItem('gdpr-accepted');
+          if (val === null) {
+            var p = document.querySelector('.gdpr-popup');
+            if (p) { p.classList.remove('gdpr-popup--hidden'); p.classList.add('gdpr-popup--visible'); }
+          }
+        } catch (e) {
+          var p = document.querySelector('.gdpr-popup');
+          if (p) { p.classList.remove('gdpr-popup--hidden'); p.classList.add('gdpr-popup--visible'); }
+        }
+      })();
+    </script>
 </body></html>
