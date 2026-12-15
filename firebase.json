@@ -6,6 +6,23 @@
       "**/.*",
       "**/node_modules/**",
       "README.md"
+    ],
+    "redirects": [
+      {
+        "source": "/melodihuset",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/melodihuset/",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/melodihuset/index.html",
+        "destination": "/",
+        "type": 301
+      }
     ]
   }
 }
