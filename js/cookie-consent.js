@@ -2,6 +2,7 @@
   'use strict';
 
   var STORAGE_KEY = 'melodihuset-consent-v2';
+  var COOKIE_NAME = STORAGE_KEY;
   var CONSENT_VERSION = 2;
   var GA4_ID = 'G-0VWT7KB46J';
   var state = { version: CONSENT_VERSION, necessary: true, statistics: false, media: false, updatedAt: null };
@@ -52,10 +53,50 @@
       '</div>' +
     '</div>';
 
+  function cookieDomain() {
+    var host = String(window.location.hostname || '').toLowerCase();
+    if (host === 'melodihuset.no' || host.endsWith('.melodihuset.no')) return '.melodihuset.no';
+    return '';
+  }
+
+  function readCookie(name) {
+    var escaped = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    var match = document.cookie.match(new RegExp('(?:^|; )' + escaped + '=([^;]*)'));
+    return match ? decodeURIComponent(match[1]) : null;
+  }
+
+  function writeCookie(name, value) {
+    var domain = cookieDomain();
+    var parts = [
+      name + '=' + encodeURIComponent(value),
+      'Path=/',
+      'Max-Age=' + 60 * 60 * 24 * 365,
+      'SameSite=Lax'
+    ];
+    if (domain) parts.push('Domain=' + domain);
+    if (window.location.protocol === 'https:') parts.push('Secure');
+    document.cookie = parts.join('; ');
+  }
+
   function readConsent() {
+    var raw = null;
+    // Den delte samtykkekapselen vinner når begge finnes: den er felles for
+    // melodihuset.no og www.melodihuset.no, mens localStorage bare gjelder én
+    // vert. Eldre localStorage uten kapsel virker fortsatt som reserve.
     try {
-      var raw = window.localStorage.getItem(STORAGE_KEY);
-      if (!raw) return null;
+      raw = readCookie(COOKIE_NAME);
+    } catch (error) {
+      raw = null;
+    }
+    if (!raw) {
+      try {
+        raw = window.localStorage.getItem(STORAGE_KEY);
+      } catch (error) {
+        raw = null;
+      }
+    }
+    if (!raw) return null;
+    try {
       var parsed = JSON.parse(raw);
       if (!parsed || parsed.version !== CONSENT_VERSION) return null;
       return {
@@ -71,12 +112,18 @@
   }
 
   function persist() {
+    var serialized = JSON.stringify(state);
     try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      window.localStorage.setItem(STORAGE_KEY, serialized);
       window.localStorage.removeItem('gdpr-accepted');
       window.localStorage.removeItem('melodihuset-consent-v1');
     } catch (error) {
       /* Nettleseren kan nekte lagring; valget gjelder da for denne visningen. */
+    }
+    try {
+      writeCookie(COOKIE_NAME, serialized);
+    } catch (error) {
+      /* En nødvendig samtykkekapsel er et pluss, ikke et krav for å huske valget lokalt. */
     }
   }
 
