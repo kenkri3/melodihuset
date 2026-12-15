@@ -37,6 +37,7 @@
                 <a href="https://www.melodihuset.no/hvorfor-velge-oss" class="hover:text-pink-600 transition-colors" style="cursor: default;">Om Oss</a>
                 <a href="#tjenester" class="hover:text-pink-600 transition-colors" style="cursor: default;">Tjenester</a>
                 <a href="#priser" class="hover:text-pink-600 transition-colors" style="cursor: default;">Priser</a>
+                <a href="#gavekort" class="hover:text-pink-600 transition-colors" style="cursor: default;">Gavekort</a>
                 <a href="https://www.melodihuset.no/anmeldelser" class="hover:text-pink-600 transition-colors" style="cursor: default;">Anmeldelser</a>
                 <a href="#kontakt" class="hover:text-pink-600 transition-colors" style="cursor: default;">Kontakt</a>
             </div>
@@ -61,6 +62,7 @@
                 <a href="https://www.melodihuset.no/hvorfor-velge-oss" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Om Oss</a>
                 <a href="#tjenester" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Tjenester</a>
                 <a href="#priser" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Priser</a>
+                <a href="#gavekort" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Gavekort</a>
                 <a href="https://www.melodihuset.no/anmeldelser" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Anmeldelser</a>
                 <a href="#kontakt" class="mobile-link hover:text-pink-600 transition-all active:scale-95" style="cursor: default;">Kontakt</a>
                 
@@ -260,6 +262,71 @@
         </div>
     </section>
 
+    <!-- Gift Card Section -->
+    <section class="max-w-7xl mx-auto px-4 md:px-6 py-12 md:py-20 transition-all duration-1000 opacity-100 translate-y-0 opacity-0 translate-y-10" id="gavekort">
+        <div class="max-w-4xl mx-auto glass-card rounded-3xl md:rounded-[40px] p-6 md:p-12">
+            <div class="text-center space-y-4 md:space-y-6 mb-8 md:mb-10">
+                <p class="script-font text-2xl md:text-3xl text-pink-600">Gavekort</p>
+                <h2 class="text-3xl md:text-5xl text-gray-900 serif">Gi bort en sangopplevelse</h2>
+                <p class="text-sm md:text-lg text-gray-700 max-w-2xl mx-auto">Gi noen du er glad i en opplevelse i studio hos Melodihuset AS. Velg beløp og om du vil betale med Vipps eller faktura.</p>
+            </div>
+            <img src="assets/images/gavekort.png" alt="Gavekort fra Melodihuset AS" class="w-full max-w-2xl mx-auto rounded-2xl shadow-lg mb-8" loading="lazy">
+            <div data-fs-success style="display: none" class="mb-8 p-6 rounded-2xl bg-white/60 backdrop-blur-md border border-green-200 text-green-700 text-center font-bold">
+                <i class="bi bi-check-circle-fill mr-2"></i> Takk! Bestillingen er sendt. Vi kontakter deg om betaling og avtale for gavekortet.
+            </div>
+            <div data-fs-error style="display: none" class="mb-8 p-6 rounded-2xl bg-white/60 backdrop-blur-md border border-red-200 text-red-700 text-center font-bold">
+                <i class="bi bi-exclamation-triangle-fill mr-2"></i> Noe gikk galt. Vennligst sjekk feltene eller prøv igjen senere.
+            </div>
+            <form id="gavekort-form" action="https://formspree.io/f/xykannpd" method="POST" class="space-y-4 md:space-y-6 text-left">
+                <input type="hidden" name="_subject" value="Gavekortbestilling – Melodihuset AS">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+                    <div>
+                        <label class="block text-xs md:text-sm font-bold text-gray-700 mb-2" for="gavekort-navn">Navn</label>
+                        <input id="gavekort-navn" type="text" name="navn" placeholder="Ditt navn" required="" data-fs-field="" class="w-full px-4 md:px-5 py-3 md:py-4 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-pink-300 bg-white/50 text-sm md:text-base">
+                        <span data-fs-error="navn" class="text-xs text-red-500 ml-2"></span>
+                    </div>
+                    <div>
+                        <label class="block text-xs md:text-sm font-bold text-gray-700 mb-2" for="gavekort-epost">E-post</label>
+                        <input id="gavekort-epost" type="email" name="email" placeholder="Din e-post" required="" data-fs-field="" class="w-full px-4 md:px-5 py-3 md:py-4 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-pink-300 bg-white/50 text-sm md:text-base">
+                        <span data-fs-error="email" class="text-xs text-red-500 ml-2"></span>
+                    </div>
+                    <div>
+                        <label class="block text-xs md:text-sm font-bold text-gray-700 mb-2" for="gavekort-telefon">Telefon</label>
+                        <input id="gavekort-telefon" type="tel" name="telefon" placeholder="Telefonnummer" required="" data-fs-field="" class="w-full px-4 md:px-5 py-3 md:py-4 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-pink-300 bg-white/50 text-sm md:text-base">
+                        <span data-fs-error="telefon" class="text-xs text-red-500 ml-2"></span>
+                    </div>
+                    <div>
+                        <label class="block text-xs md:text-sm font-bold text-gray-700 mb-2" for="gavekort-adresse">Adresse</label>
+                        <input id="gavekort-adresse" type="text" name="adresse" placeholder="Gateadresse, postnummer og sted" required="" data-fs-field="" class="w-full px-4 md:px-5 py-3 md:py-4 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-pink-300 bg-white/50 text-sm md:text-base">
+                        <span data-fs-error="adresse" class="text-xs text-red-500 ml-2"></span>
+                    </div>
+                    <div>
+                        <label class="block text-xs md:text-sm font-bold text-gray-700 mb-2" for="gavekort-belop">Beløp (kr)</label>
+                        <input id="gavekort-belop" type="number" name="belop" min="1000" step="100" placeholder="Minimum 1000" required="" data-fs-field="" class="w-full px-4 md:px-5 py-3 md:py-4 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-pink-300 bg-white/50 text-sm md:text-base">
+                        <span data-fs-error="belop" class="text-xs text-red-500 ml-2"></span>
+                        <p class="text-xs text-gray-500 mt-2">Minimum 1000 kr. 1000 kr tilsvarer én time i studio. Gjennomsnitt for innspilling av en låt er 3000–5000 kr når bakgrunnsmusikken er klar.</p>
+                    </div>
+                    <fieldset>
+                        <legend class="block text-xs md:text-sm font-bold text-gray-700 mb-2">Betalingsmåte</legend>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <label class="flex items-center gap-3 rounded-xl border border-gray-200 bg-white/50 px-4 py-3 text-sm md:text-base cursor-pointer">
+                                <input type="radio" name="betaling" value="Vipps" required="" data-fs-field="" class="accent-pink-600">
+                                <span>Vipps</span>
+                            </label>
+                            <label class="flex items-center gap-3 rounded-xl border border-gray-200 bg-white/50 px-4 py-3 text-sm md:text-base cursor-pointer">
+                                <input type="radio" name="betaling" value="Faktura" required="" data-fs-field="" class="accent-pink-600">
+                                <span>Faktura</span>
+                            </label>
+                        </div>
+                        <span data-fs-error="betaling" class="text-xs text-red-500 ml-2"></span>
+                        <p class="text-xs text-gray-500 mt-2">Vippsnummer: 144386. Etter at vi har mottatt bestillingen, kontakter vi deg for betaling og avtale om gavekortet.</p>
+                    </fieldset>
+                </div>
+                <button type="submit" data-fs-submit-btn="" class="w-full bg-[#EAB7E9] text-gray-900 py-3 md:py-4 rounded-xl font-bold text-base md:text-lg btn-hover shadow-lg disabled:opacity-50 disabled:cursor-not-allowed">Bestill gavekort</button>
+            </form>
+        </div>
+    </section>
+
     <!-- Social Proof / Videos -->
     <section class="max-w-7xl mx-auto px-4 md:px-6 py-12 md:py-20 transition-all duration-1000 opacity-100 translate-y-0 opacity-0 translate-y-10">
         <div class="text-center mb-8 md:mb-16">
@@ -431,4 +498,9 @@
         }
       })();
     </script>
+    <script>
+        window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+        formspree('initForm', { formElement: '#gavekort-form', formId: 'xykannpd' });
+    </script>
+    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
 </body></html>
